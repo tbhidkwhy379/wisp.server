@@ -16,7 +16,7 @@
   "author": "Mercury Workshop",
   "license": "GNU AFFERO",
   "dependencies": {
-    "@mercuryworkshop/wisp-js": "^0.4.1"
+    "@mercuryworkshop/wisp-js": "0.5.4"
   },
   "devDependencies": {},
   "packageManager": "pnpm@10.18.3"
